@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">NavApp</string>
+
+    <!-- Bottom Nav Items -->
+    <string name="home">Home</string>
+    <string name="favorites">Favorites</string>
+    <string name="email">Email</string>
+    <string name="profile">Profile</string>
+    <string name="location">Location</string>
+
+    <!-- FAB -->
+    <string name="fab_add">Add</string>
+    <string name="fab_share">Share</string>
+    <string name="fab_language">Language</string>
+    <string name="fab_map">Open Map</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Welcome Back 👋</string>
+    <string name="home_subtitle">Explore the app using the bottom navigation</string>
+    <string name="home_card1_title">Daily Tip</string>
+    <string name="home_card1_body">Keep your apps organized and your UI clean. Material 3 is your friend.</string>
+    <string name="home_card2_title">Quick Stats</string>
+    <string name="home_card2_body">You have 3 new notifications and 2 favorites saved.</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_title">Your Favorites ❤️</string>
+    <string name="favorites_subtitle">Items you\'ve saved will appear here</string>
+    <string name="fav_item1">Kotlin Coroutines Guide</string>
+    <string name="fav_item2">Material 3 Design Docs</string>
+    <string name="fav_item3">Jetpack Compose Samples</string>
+
+    <!-- Email Screen -->
+    <string name="email_title">Inbox 📧</string>
+    <string name="email_subtitle">Tap to compose a new email</string>
+    <string name="email_compose">Compose Email</string>
+    <string name="email_msg1">Meeting rescheduled to Friday at 3pm</string>
+    <string name="email_msg2">Your order has been shipped!</string>
+    <string name="email_msg3">New follower on your profile</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">My Profile 🧑</string>
+    <string name="profile_name">Alex Dev</string>
+    <string name="profile_role">Mobile Developer</string>
+    <string name="profile_bio">Building awesome Android apps with Kotlin and Compose.</string>
+    <string name="profile_open_web">Visit Portfolio</string>
+
+    <!-- Location Screen -->
+    <string name="location_title">You are here 📍</string>
+    <string name="location_subtitle">Location services are active</string>
+    <string name="location_open_maps">Open in Google Maps</string>
+    <string name="location_lat">Latitude: 19.4326 N</string>
+    <string name="location_lon">Longitude: 99.1332 W</string>
+</resources>
